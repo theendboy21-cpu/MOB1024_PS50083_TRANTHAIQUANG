@@ -10,7 +10,7 @@ public class Main {
     public static void main(String[] args) {
         LibraryService service = new LibraryService();
         Scanner sc = new Scanner(System.in);
-        service.loadFromFile(); // Tự động nạp dữ liệu khi mở chương trình
+        service.loadFromFile(); 
 
         while (true) {
             System.out.println("\n===== QUẢN LÝ THƯ VIỆN - GIAI ĐOẠN 1 =====");
@@ -110,7 +110,6 @@ public class Main {
         }
     }
 
-    // Hàm ép nhập chuỗi không được để trống
     private static String inputNonEmpty(Scanner sc, String prompt) {
         while (true) {
             System.out.print(prompt);
