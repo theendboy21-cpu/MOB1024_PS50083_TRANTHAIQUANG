@@ -1,0 +1,4 @@
+SV01,Nguyễn Văn An,3.2
+SV02,Trần Thị Bình
+SV03,Lê Hoàng Cường,ba điểm
+SV04,Phạm Ngọc Diệp,3.9
