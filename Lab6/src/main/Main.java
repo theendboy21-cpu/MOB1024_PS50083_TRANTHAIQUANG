@@ -63,6 +63,7 @@ public class Main {
         System.out.println("\n>> Thêm node 'Class SE03' vào Software Engineering (id 5)");
         Tree t = new Tree("Class SE03", 5, 4);
         int id = repo.insert(t);
+        t.setNodeId(id);
         System.out.println("Node mới id = " + id);
         t.setNodeName("Class SE03 - K20");
         System.out.println(repo.update(t) ? "Đổi tên thành công: " + repo.getById(id) : "Đổi tên thất bại");

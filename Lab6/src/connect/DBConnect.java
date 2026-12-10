@@ -16,7 +16,7 @@
         //  └ loại CSDL ┘      └ máy : cổng ┘   └──── tên database ───┘   └ bỏ kiểm tra chứng chỉ SSL (môi trường học) ┘
         private static final String URL = "jdbc:sqlserver://localhost:1433;databaseName=lab06_jdbc;encrypt=true;trustServerCertificate=true;";
         private static final String USER = "sa";
-        private static final String PASSWORD = "123456";
+        private static final String PASSWORD = "123456";    
 
         /**
          * TODO (DEMO Bài 1):
