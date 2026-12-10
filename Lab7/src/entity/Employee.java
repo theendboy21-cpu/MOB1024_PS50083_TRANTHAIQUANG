@@ -16,9 +16,12 @@ public class Employee {
     }
 
     public Employee(int id, String name, double salary) {
-        this.id = id;
-        this.name = name;
-        this.salary = salary;
+        // this.id = id;
+        // this.name = name;
+        // this.salary = salary;
+        setId(id);
+        setName(name);
+        setSalary(salary);
     }
 
     public int getId() {
@@ -26,6 +29,9 @@ public class Employee {
     }
 
     public void setId(int id) {
+        if(id < 0) {
+            throw new IllegalArgumentException("ID must be non-negative.");
+        }
         this.id = id;
     }
 
@@ -34,6 +40,9 @@ public class Employee {
     }
 
     public void setName(String name) {
+        if(name == null || name.trim().isEmpty()) {
+            throw new IllegalArgumentException("Name cannot be null or empty.");
+        }
         this.name = name;
     }
 
@@ -42,6 +51,9 @@ public class Employee {
     }
 
     public void setSalary(double salary) {
+        if(salary < 0) {
+            throw new IllegalArgumentException("Salary must be non-negative.");
+        }
         this.salary = salary;
     }
 
